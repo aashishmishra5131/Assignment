@@ -25,7 +25,7 @@ app.get("/", (req, res) => {
   res.json({ message: "HN Scraper API is running" });
 });
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 4000;
 
 app.listen(PORT, async () => {
   console.log(`Server running on port ${PORT}`);
